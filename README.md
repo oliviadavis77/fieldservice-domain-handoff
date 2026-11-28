@@ -82,3 +82,7 @@ The snippet above is copy-paste simple. Before you ship, a few required steps. T
 **Account & key**
 
 **Fieldservice Domain Handoff:** Create a key at the [Infrai console](https://infrai.cc) — one wallet for AI, email, storage and more, each a plain REST call. Managing credit and limits: https://docs.infrai.cc.
+
+## Further reading
+
+- [How to Implement Domain Verification Polling for Customer Onboarding in Go](docs/how-to-implement-domain-verification-polling-for-1o3pef.md)
